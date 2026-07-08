@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{21AC6448-58A2-4B52-ADCC-4E79AE1205CC}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ClothQuickTransform</RootNamespace>
+    <AssemblyName>ClothQuickTransform</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="0Harmony" />
+    <Reference Include="Assembly-CSharp">
+      <HintPath>D:\[ScrewThisNoise] HoneySelect 2 DX BetterRepack R16\StudioNEOV2_Data\Managed\Assembly-CSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="BepInEx" />
+    <Reference Include="HS2API" />
+    <Reference Include="HS2_ExtensibleSaveFormat" />
+    <Reference Include="IL">
+      <HintPath>D:\[ScrewThisNoise] HoneySelect 2 DX BetterRepack R16\StudioNEOV2_Data\Managed\IL.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <HintPath>D:\[ScrewThisNoise] HoneySelect 2 DX BetterRepack R16\StudioNEOV2_Data\Managed\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml" />
+    <Reference Include="UnityEngine.AssetBundleModule" />
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>D:\[ScrewThisNoise] HoneySelect 2 DX BetterRepack R16\StudioNEOV2_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>D:\[ScrewThisNoise] HoneySelect 2 DX BetterRepack R16\StudioNEOV2_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI" />
+    <Reference Include="UnityEngine.UIModule" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ClothQuickTransform.cs" />
+    <Compile Include="ClothQuickTransformController.cs" />
+    <Compile Include="ClothQuickTransformMapData.cs" />
+    <Compile Include="KKAPI\Utilities\TranslationHelper.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ToolBox\Binary.cs" />
+    <Compile Include="ToolBox\EditablePair.2.cs" />
+    <Compile Include="ToolBox\EditablePair.cs" />
+    <Compile Include="ToolBox\Extensions\Action.2.cs" />
+    <Compile Include="ToolBox\Extensions\Action.cs" />
+    <Compile Include="ToolBox\Extensions\HarmonyExtensions.cs" />
+    <Compile Include="ToolBox\Extensions\HashedPair.cs" />
+    <Compile Include="ToolBox\Extensions\IMGUIExtensions.cs" />
+    <Compile Include="ToolBox\Extensions\LambdaComparer.cs" />
+    <Compile Include="ToolBox\Extensions\MonoBehaviourExtensions.cs" />
+    <Compile Include="ToolBox\Extensions\ReflectionExtensions.cs" />
+    <Compile Include="ToolBox\Extensions\TransformExtensions.cs" />
+    <Compile Include="ToolBox\Extensions\VariousExtensions.cs" />
+    <Compile Include="ToolBox\Extensions\XmlExtensions.cs" />
+    <Compile Include="ToolBox\GenericConfig.cs" />
+    <Compile Include="ToolBox\GenericPlugin.cs" />
+    <Compile Include="ToolBox\HashedWeakReference.cs" />
+    <Compile Include="ToolBox\TimelineCompatibility.cs" />
+    <Compile Include="ToolBox\TranslationDictionary.cs" />
+    <Compile Include="ToolBox\WeakKeyDictionary.cs" />
+    <Compile Include="ToolBox\WeakReference.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\toolbar_icon.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
